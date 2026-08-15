@@ -1,0 +1,12 @@
+{
+  "name": "india-navigator",
+  "version": "1.0.0",
+  "description": "A route-planning and travel guide website covering major cities across India.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
